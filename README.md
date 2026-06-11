@@ -148,14 +148,23 @@ Distributed under the **MIT License**. See `LICENSE` for more information.
 ---
 
 ## 👨‍💻 Developer
-**MOSTAFA ALI MOHAMED ELSHARQAWI**
+**Abdelkreem ALI MOHAMED Frahat**
 
 📍 **Location**: Menoufia, Egypt
-📧 **Email**: [mostafa.elsharqawi@gmail.com](mailto:mostafa.elsharqawi@gmail.com)
+📧 **Email**: [Abdelkreem.Frahat@gmail.com](mailto:Abdelkreem.Frahat@gmail.com)
 📱 **Phone**: [+201276913999](tel:+201276913999)
-💼 **LinkedIn**: [Mostafa Ali Mohamed Elsharqawi](https://www.linkedin.com/in/mostafa-elsharqawy/)
-🐙 **GitHub**: [@mstfyshrqawy520-alt](https://github.com/mstfyshrqawy520-alt)
-🌐 **Portfolio**: [My Portfolio](https://mstfyshrqawy520-alt.github.io/my-Portfolio/)
+💼 **LinkedIn**: [Abdelkreem Ali Mohamed Frahat](https://www.linkedin.com/in/abdelkreem-frahat-160g/)
+🐙 **GitHub**: [@abdelkree5](https://github.com/abdelkree5)
+🌐 **Portfolio**: [My Portfolio](https://abdelkree5.github.io/my-Portfolio/)
 
 ---
-*Made with ❤️ by Mostafa Ali Mohamed Elsharqawi | AI & ML Engineer*
+*Made with ❤️ by Abdelkreem Ali Mohamed Frahat | AI & ML Engineer*
+
+
+---
+
+## 👨‍💻 Developer
+**Developed by abdelkreem abdelhaleem frahat**
+
+* **LinkedIn:** [abdelkreem abdelhaleem frahat](https://www.linkedin.com/in/abdelkreem-frahat-160g/)
+* **Phone:** 01025453847
